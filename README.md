@@ -18,11 +18,22 @@ Download individual videos from PMVHaven.com as MP4, choose resolution, and auto
 - No data is ever collected or transmitted, all processing is done locally.
 
 **INSTALLATION:**
-The extension can be installed from Mozilla at https://addons.mozilla.org/en-US/firefox/addon/pmvhaven-downloader. That will make the installation permanent and allow automatic updates, while a manual installation with the file in this repository only works until Firefox is restarted. For a manual installation, follow the steps below:
+The extension cannot be installed directly from Mozilla anymore because they are prudes who frown upon extensions to download adult content. The only options are to load the extension temporarily (which requires loading again time you open Firefox) or to use Firefox Developer Edition to have it permanently installed.
+
+For a temporary installation on regular Firefox, follow the steps below:
 
 - On Firefox, type about:debugging in the address bar.
 - Click on _This Firefox_ on the left.
 - Click on _Load Temporary Add-on..._
+- Locate the .zip file with the extension.
+- Click the _Extensions_ button on the toolbar or type about:extensions in the address bar and click on the extension's card to pin the icon to the toolbar or allow the extension in incognito windows as desired.
+
+For a permanent install on Firefox Developer Edition, follow these steps:
+
+- Type about:config in the address bar.
+- Search for xpinstall.signatures.required and set it to false.
+- Type about:addons in the address bar.
+- Click on the cog icon and select _Install Add-on From File..._
 - Locate the .zip file with the extension.
 - Click the _Extensions_ button on the toolbar or type about:extensions in the address bar and click on the extension's card to pin the icon to the toolbar or allow the extension in incognito windows as desired.
 

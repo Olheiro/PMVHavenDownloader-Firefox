@@ -18,7 +18,7 @@ Download individual videos from PMVHaven.com as MP4, choose resolution, and auto
 - No data is ever collected or transmitted, all processing is done locally.
 
 **INSTALLATION:**
-The extension cannot be installed directly from Mozilla anymore because they are prudes who frown upon extensions to download adult content. The only options are to load the extension temporarily (which requires loading again time you open Firefox) or to use Firefox Developer Edition to have it permanently installed.
+The extension cannot be installed directly from Mozilla anymore because they are prudes who frown upon extensions to download adult content. The only options are to load the extension temporarily (which requires loading again time you open Firefox) or to use Firefox Developer Edition to have it permanently installed. Note that version 1.205 and below cannot be installed because the extension ID is blocked by Mozilla. Version 1.206 onward use a different ID and that's the only change in relation to 1.205.
 
 For a temporary installation on regular Firefox, follow the steps below:
 
